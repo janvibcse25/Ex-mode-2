@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forma Architects - Project Showcase</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="janvi_style.css">
+</head>
+<body>
+
+    <!-- ===== NAV ===== -->
+    <nav>
+        <a href="#home" class="nav-brand">Forma</a>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#footer">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- ===== HERO ===== -->
+    <div id="home" class="hero">
+        <p class="hero-eyebrow">Est. 2008 — Beverly Hills, CA</p>
+        <h1 class="hero-title">
+            Forma<br>
+            <em>Architects</em>
+        </h1>
+        <div class="hero-divider"></div>
+        <p class="hero-sub">Designing the Future, Today.</p>
+        <a href="#projects" class="hero-scroll">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </a>
+    </div>
+
+    <!-- ===== PROJECTS ===== -->
+    <section id="projects">
+        <div class="section-header">
+            <span class="section-label">Portfolio</span>
+            <div class="section-line"></div>
+        </div>
+        <h2 class="section-title">Signature <em>Projects</em></h2>
+
+        <div class="projects-grid">
+
+            <!-- Card 1 -->
+            <div class="project-card">
+                <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=700&h=900&fit=crop" alt="The Glass Mansion">
+                <div class="card-overlay"></div>
+                <div class="card-content">
+                    <p class="card-number">Project 001</p>
+                    <h3 class="card-title">The Glass<br>Mansion</h3>
+                    <p class="card-location">Beverly Hills</p>
+                    <a href="#modal1" class="card-btn">View Details</a>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="project-card">
+                <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=700&h=900&fit=crop" alt="Apex Corporate Tower">
+                <div class="card-overlay"></div>
+                <div class="card-content">
+                    <p class="card-number">Project 002</p>
+                    <h3 class="card-title">Apex Corporate<br>Tower</h3>
+                    <p class="card-location">Downtown Metropolis</p>
+                    <a href="#modal2" class="card-btn">View Details</a>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="project-card">
+                <img src="https://images.pexels.com/photos/1115804/pexels-photo-1115804.jpeg?w=700&h=900&fit=crop" alt="Modernist Retreat">
+                <div class="card-overlay"></div>
+                <div class="card-content">
+                    <p class="card-number">Project 003</p>
+                    <h3 class="card-title">Modernist<br>Retreat</h3>
+                    <p class="card-location">Swiss Alps</p>
+                    <a href="#modal3" class="card-btn">View Details</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ===== ABOUT STRIP ===== -->
+    <div id="about" class="about-strip">
+        <div class="about-inner">
+            <div>
+                <p class="about-quote">
+                    "Architecture is <span>frozen music</span> — each project a movement waiting to unfold."
+                </p>
+                <div class="stat-row">
+                    <div class="stat-item">
+                        <p class="stat-num">18+</p>
+                        <p class="stat-label">Years Active</p>
+                    </div>
+                    <div class="stat-item">
+                        <p class="stat-num">64</p>
+                        <p class="stat-label">Projects Built</p>
+                    </div>
+                    <div class="stat-item">
+                        <p class="stat-num">12</p>
+                        <p class="stat-label">Awards Won</p>
+                    </div>
+                </div>
+            </div>
+            <div class="about-text">
+                <p>Forma Architects is a globally recognized design studio specializing in bespoke residential estates, landmark commercial towers, and immersive retreat spaces.</p>
+                <p>We believe that every structure should tell a story — one of place, material, light, and the lives that will unfold within its walls. Our multidisciplinary team of architects, landscape artists, and interior designers collaborate to create spaces that are as functional as they are breathtaking.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== MODALS (CSS :target — no JavaScript!) ===== -->
+
+    <!-- Modal 1 -->
+    <div id="modal1" class="modal-overlay">
+        <div class="modal-box">
+            <a href="#projects" class="modal-close">Close</a>
+            <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=860&h=320&fit=crop" alt="The Glass Mansion" class="modal-hero-img">
+            <div class="modal-body">
+                <span class="modal-tag">Residential — Contemporary</span>
+                <h2 class="modal-title">The Glass <em>Mansion</em></h2>
+                <div class="modal-divider"></div>
+                <div class="modal-gallery">
+                    <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=400&h=200&fit=crop" alt="Interior 1">
+                    <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=400&h=200&fit=crop" alt="Interior 2">
+                </div>
+                <div class="modal-specs">
+                    <div class="spec-item">
+                        <p class="spec-label">Style</p>
+                        <p class="spec-value">Contemporary Minimalist</p>
+                    </div>
+                    <div class="spec-item">
+                        <p class="spec-label">Location</p>
+                        <p class="spec-value">Beverly Hills, CA</p>
+                    </div>
+                    <div class="spec-item spec-desc">
+                        <p class="spec-label">Overview</p>
+                        <p>A sprawling 10,000 sq ft estate blending natural stone with floor-to-ceiling glass to create a seamless indoor-outdoor experience. Every room frames a curated view of the surrounding landscape.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 2 -->
+    <div id="modal2" class="modal-overlay">
+        <div class="modal-box">
+            <a href="#projects" class="modal-close">Close</a>
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=860&h=320&fit=crop" alt="Apex Tower" class="modal-hero-img">
+            <div class="modal-body">
+                <span class="modal-tag">Commercial — High-Tech</span>
+                <h2 class="modal-title">Apex Corporate <em>Tower</em></h2>
+                <div class="modal-divider"></div>
+                <div class="modal-gallery single">
+                    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=760&h=260&fit=crop" alt="Office Interior">
+                </div>
+                <div class="modal-specs">
+                    <div class="spec-item">
+                        <p class="spec-label">Style</p>
+                        <p class="spec-value">High-Tech Corporate</p>
+                    </div>
+                    <div class="spec-item">
+                        <p class="spec-label">Location</p>
+                        <p class="spec-value">Downtown Metropolis</p>
+                    </div>
+                    <div class="spec-item spec-desc">
+                        <p class="spec-label">Overview</p>
+                        <p>An award-winning 80-story skyscraper featuring sustainable architecture and open-concept collaborative workspaces. Recipient of the 2024 Global Design Excellence Award.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 3 -->
+    <div id="modal3" class="modal-overlay">
+        <div class="modal-box">
+            <a href="#projects" class="modal-close">Close</a>
+            <img src="https://images.pexels.com/photos/1115804/pexels-photo-1115804.jpeg?w=860&h=320&fit=crop" alt="Modernist Retreat" class="modal-hero-img">
+            <div class="modal-body">
+                <span class="modal-tag">Retreat — Brutalist</span>
+                <h2 class="modal-title">Modernist <em>Retreat</em></h2>
+                <div class="modal-divider"></div>
+                <div class="modal-gallery single">
+                    <img src="https://images.unsplash.com/photo-1558442074-3c19857bc1dc?w=760&h=260&fit=crop" alt="Interior">
+                </div>
+                <div class="modal-specs">
+                    <div class="spec-item">
+                        <p class="spec-label">Style</p>
+                        <p class="spec-value">Brutalist &amp; Modern</p>
+                    </div>
+                    <div class="spec-item">
+                        <p class="spec-label">Location</p>
+                        <p class="spec-value">Swiss Alps</p>
+                    </div>
+                    <div class="spec-item spec-desc">
+                        <p class="spec-label">Overview</p>
+                        <p>A breathtaking retreat built into the mountainside, utilizing exposed concrete and warm wood accents. Designed to harmonize with the alpine landscape through restrained brutalist principles.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer id="footer">
+        <a href="#home" class="footer-brand">✦ Forma Architects</a>
+        <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="mailto:contact@forma.com">contact@forma.com</a></li>
+        </ul>
+        <p class="footer-copy">© 2026 Forma Architects. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
